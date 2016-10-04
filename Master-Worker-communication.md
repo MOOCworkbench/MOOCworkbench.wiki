@@ -56,5 +56,25 @@ The worker saves the new model and immediately after saving starts execution of 
 #### Cancelling an already running experiment
 In case the researcher or any of the system administrators wish to cancel an already running experiment, than this can be achieved by the Master by posting the updated ExperimentRun model to the Worker. The Worker checks on each Post if the status has changed to `Cancelled`. If this is the case, the Worker will cancel the run, if applicable.
 
+### Status choices
+For the Worker, the following Status choices are possible:
+```
+
+    AVAILABLE = 'AV'
+    NOT_AVAILABLE = 'NO'
+    BUSY = 'BU'
+    UNKNOWN = 'UN' 
+    DOWN = 'DO' 
+    ERROR = 'ER' 
+```
+
+For the ExperimentRun, the following Status choices are possible:
+```
+    CREATED = 'CR'
+    RUNNING = 'RU'
+    SUCCESS = 'SU'
+    ERROR = 'ER'
+    CANCELLED = 'CA'
+```
 ### Implementation details
 The used software on both sides will be implemented with `djangorestframework`, which provides many of the functionalities out of the box that are required for communication between these two entities.
