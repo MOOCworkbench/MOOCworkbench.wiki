@@ -24,3 +24,11 @@ On the master Django web app, a Worker model will represent the available worker
 This model will be mirrored on the Worker-side, and both sides will use a REST API for getting and setting. It is important, however, that only one of the two performs a `post`. So, in this case, it seems most logical to have the Worker `post` data about itself to the master, such as the current status and the location. 
 
 #### Adding a new worker
+Adding a new worker, will work as follows:
+- As soon as the Worker is started, it performs a `POST` to the master with its name, which is randomly generated, its location, its status, which initially will be `Available` and the generated communication key.
+- The master stores this data unedited in the database.
+
+#### Status report
+The workers will have to let the master know that they are still available, as well as their current status and progress on an experiment, if applicable. To accomplish this, the Worker model is simply kept up to date with the current status when an event happens, for example change to `Busy` when running an experiment. On each status report, the Worker model is posted to the master, which automatically contains the newest available status information.
+
+In case no status report is received, the master marks the worker as `Unavailable` and will not send it any experiment jobs until a new status report is received.
