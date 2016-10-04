@@ -33,7 +33,9 @@ Adding a new worker, will work as follows:
 #### Status report
 The workers will have to let the master know that they are still available, as well as their current status and progress on an experiment, if applicable. To accomplish this, the Worker model is simply kept up to date with the current status when an event happens, for example change to `Busy` when running an experiment. On each status report, the Worker model is posted to the master, which automatically contains the newest available status information.
 
-In case no status report is received, the master marks the worker as `Unavailable` and will not send it any experiment jobs until a new status report is received.
+In case three status report are not received on time, the master marks the worker as `Unavailable` and will not send it any experiment jobs until a new status report is received.
+
+![Worker missing](https://jochemdegoede.stackstorage.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=1704&y=953&a=true&file=Worker%2520disappearing.png&t=ypF9Vd5X5iydYYg&scalingup=0)
 
 #### Submitting an experiment
 In order to submit an experiment to the worker, the master will send a `post` for the ExperimentRun model, which will be mirrored on both the master and the worker, and which contains all the required information for running the code. 
