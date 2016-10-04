@@ -46,3 +46,8 @@ The master submits the job as follows:
 
 The worker saves the new model and immediately after saving starts execution of the experiment:
 - The relevant git repository from either gitolite or GitHub is cloned. For the latter, the token is encapsulated into the `git_repo_url` field so that the worker has the rights to clone the repository, in case it is a private repo. This is not required for a public repository.
+
+![Submitting a new experiment - sequence diagram](https://jochemdegoede.stackstorage.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=1704&y=953&a=true&file=Sequence%2520diagram%2520gitolite%2520success.png&t=F8yfGT03uTC5BsF&scalingup=0)
+
+### Implementation details
+The used software on both sides will be implemented with `djangorestframework`, which provides many of the functionalities out of the box that are required for communication between these two entities.
