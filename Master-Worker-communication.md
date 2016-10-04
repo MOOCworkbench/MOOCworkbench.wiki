@@ -19,9 +19,11 @@ This leads to the following high-level objectives for the communication between 
 ### Communication design
 Based on the high-level objectives, communication between the master and worker will be built using the JSON format over HTTP(S). JSON is efficient, flexible and fast, and the messages will be tunneled over HTTP(S), with which the built in status codes will be used to return success. The MOOC workbench will use a REST API. This allows for resources to be added, updated and deleted using the HTTP methods `post`, `get`, `patch`, `delete`. 
 
+The use of a REST API has several advantages. It is simple to use, as it only contains four verbs, and fits well because of the relative simple operations the master and worker have to perform in their communication. Also, it is future-proof, as it allows anyone to rebuild a better worker and integrate seamlessly with this API.
+
 On the master Django web app, a Worker model will represent the available workers. It contains the fields `status`, `last_ping` to show when the last form of communication was between the master and worker, `location` the IP or FQDN for where to reach the worker and `communication_key` for secure communications. 
 
-This model will be mirrored on the Worker-side, and both sides will use a REST API for getting and setting. It is important, however, that only one of the two performs a `post`. So, in this case, it seems most logical to have the Worker `post` data about itself to the master, such as the current status and the location. 
+This model will be mirrored on the Worker-side, and both sides will use a HTTP REST API for getting and setting. It is important, however, that only one of the two performs a `post`. So, in this case, it seems most logical to have the Worker `post` data about itself to the master, such as the current status and the location. 
 
 #### Adding a new worker
 Adding a new worker, will work as follows:
@@ -32,3 +34,6 @@ Adding a new worker, will work as follows:
 The workers will have to let the master know that they are still available, as well as their current status and progress on an experiment, if applicable. To accomplish this, the Worker model is simply kept up to date with the current status when an event happens, for example change to `Busy` when running an experiment. On each status report, the Worker model is posted to the master, which automatically contains the newest available status information.
 
 In case no status report is received, the master marks the worker as `Unavailable` and will not send it any experiment jobs until a new status report is received.
+
+#### Submitting an experiment
+In order to submit an experiment to the worker, the master will send a `post` for the ExperimentRun model, which will be mirrored on both the master and the worker, and which contains all the required information for running the code. 
