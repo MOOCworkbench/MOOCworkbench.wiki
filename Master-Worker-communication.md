@@ -33,7 +33,7 @@ Adding a new worker, will work as follows:
 - The master stores this data unedited in the database.
 
 #### Status report
-The workers will have to let the master know that they are still available, as well as their current status and progress on an experiment, if applicable. To accomplish this, the Worker model is simply kept up to date with the current status when an event happens, for example change to `Busy` when running an experiment. On each status report, the Worker model is posted to the master, which automatically contains the newest available status information.
+The workers will have to let the master know that they are still available, as well as their current status and progress on an experiment, if applicable. To accomplish this, the Worker model is simply kept up to date with the current status when an event happens, for example change to `Busy` when running an experiment. On each status report, the Worker model is patched to the master, which automatically contains the newest available status information.
 
 In case three status report are not received on time, the master marks the worker as `Unavailable` and will not send it any experiment jobs until a new status report is received.
 
@@ -54,7 +54,7 @@ The worker saves the new model and immediately after saving starts execution of 
 ![Submitting a new experiment - sequence diagram](https://jochemdegoede.stackstorage.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=1704&y=953&a=true&file=Sequence%2520diagram%2520gitolite%2520success.png&t=F8yfGT03uTC5BsF&scalingup=0)
 
 #### Cancelling an already running experiment
-In case the researcher or any of the system administrators wish to cancel an already running experiment, than this can be achieved by the Master by posting the updated ExperimentRun model to the Worker. The Worker checks on each Post if the status has changed to `Cancelled`. If this is the case, the Worker will cancel the run, if applicable.
+In case the researcher or any of the system administrators wish to cancel an already running experiment, than this can be achieved by the Master by patching the updated ExperimentRun model to the Worker. The Worker checks on each `patch` if the status has changed to `Cancelled`. If this is the case, the Worker will cancel the run, if applicable.
 
 ### Status choices
 For the Worker, the following Status choices are possible:
