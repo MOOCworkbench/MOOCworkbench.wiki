@@ -23,7 +23,9 @@ The use of a REST API has several advantages. It is simple to use, as it only co
 
 On the master Django web app, a Worker model will represent the available workers. It contains the fields `status`, `last_ping` to show when the last form of communication was between the master and worker, `location` the IP or FQDN for where to reach the worker and `communication_key` for secure communications. 
 
-This model will be mirrored on the Worker-side, and both sides will use a HTTP REST API for getting and setting. It is important, however, that only one of the two performs a `post`. So, in this case, it seems most logical to have the Worker `post` data about itself to the master, such as the current status and the location. 
+This model will be mirrored on the Worker-side, and both sides will use a HTTP REST API for getting and setting. It is important, however, that only one of the two performs a `post`. So, in this case, it seems most logical to have the Worker `post` data about itself to the master, such as the current status and the location.
+
+![Models on Master and Worker](https://jochemdegoede.stackstorage.com/index.php/apps/files_sharing/ajax/publicpreview.php?x=1704&y=902&a=true&file=Master-Worker%2520classes.png&t=MzcYGVRvSVZdaeF&scalingup=0) 
 
 #### Adding a new worker
 Adding a new worker, will work as follows:
