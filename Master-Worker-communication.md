@@ -37,3 +37,12 @@ In case no status report is received, the master marks the worker as `Unavailabl
 
 #### Submitting an experiment
 In order to submit an experiment to the worker, the master will send a `post` for the ExperimentRun model, which will be mirrored on both the master and the worker, and which contains all the required information for running the code. 
+
+The ExperimentRun model consists of the following fields: `experiment_id` for the ID on the Master side, `worker_id` for the ID on the worker side, `status` for the current status of the experiment, `created`, `owner`, `selected_worker`, `git_repo_url` and `output` (str).
+
+The master submits the job as follows:
+- Upon submitting a job to run by a researcher, the master finds workers with the status `Available`. 
+- A suitable worker is chosen and the new ExperimentRun object is `posted` to the worker
+
+The worker saves the new model and immediately after saving starts execution of the experiment:
+- The relevant git repository from either gitolite or GitHub is cloned. For the latter, the token is encapsulated into the `git_repo_url` field so that the worker has the rights to clone the repository, in case it is a private repo. This is not required for a public repository.
