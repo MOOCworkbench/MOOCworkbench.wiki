@@ -59,7 +59,6 @@ In case the researcher or any of the system administrators wish to cancel an alr
 ### Status choices
 For the Worker, the following Status choices are possible:
 ```
-
     AVAILABLE = 'AV'
     NOT_AVAILABLE = 'NO'
     BUSY = 'BU'
