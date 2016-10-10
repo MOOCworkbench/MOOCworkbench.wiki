@@ -8,7 +8,7 @@ During the beginning of the implementation phase, user interviews will be done t
 
 Especially important to identify is first to establish the need for sharing: Do researchers currently feel that they are often replicating work? What is the current way of dealing with that: Do they ever re-use code from their own experiments or from other researchers? How are researchers currently sharing experiments or common functionality?  Are they satisfied with that process or does it lead to problems? If so, what kind of problems? What are the difficulties in that procedure? 
 
-Based on the answers to these questions, the final feature set of the workbench will be determined and the high level objectives of the workbench will be set. After the implementation phase is then complete, users will be invited to test and use the system in a real-world environment. This way both the situation before and after can be compared and it can be determined if the workbench fulfills its high level goals.
+Based on the answers to these questions, the final feature set of the workbench will be determined and the high level objectives of the workbench will be set. After the implementation phase is then complete, users will be invited to test and use the system in a real-world environment. A new user interview is performed after a certain period of time in which the researchers were able to test and use the system. This way both the situation before and after can be compared and it can be determined if the workbench fulfills its high level goals.
 
 ### Questions
 - Could you describe the steps in which you design/set-up/work on a MOOC experiment?
