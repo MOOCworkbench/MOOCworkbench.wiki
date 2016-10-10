@@ -77,3 +77,6 @@ For the ExperimentRun, the following Status choices are possible:
 ```
 ### Implementation details
 The used software on both sides will be implemented with `djangorestframework`, which provides many of the functionalities out of the box that are required for communication between these two entities.
+
+## Verification
+The test cases for this part of the system will consist of testing all the main functionalities described in the overview. To verify adherence to the high-level objectives such as fault tolerance and efficiency, a system simulation will be run during which measurements will take place.
