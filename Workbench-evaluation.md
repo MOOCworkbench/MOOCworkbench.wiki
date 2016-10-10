@@ -12,6 +12,7 @@ Based on the answers to these questions, the final feature set of the workbench 
 
 ### Questions
 - Could you describe the steps in which you design/set-up/work on a MOOC experiment?
+- Do you use or are you familiair with a version control system, for example git?
 - Do you currently feel that you are sometimes replicating work of others? 
 - Do you ever re-use code from you own experiments or from other researchers? If so, what kind of code?
 - How are you currently sharing experiments or common functionality? 
