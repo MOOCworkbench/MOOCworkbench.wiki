@@ -22,10 +22,9 @@ Based on the answers to these questions, the final feature set of the workbench 
 ## Testing
 In order to verify if the workbench is correctly implemented, the main objectives during each sprint will be tested. What the main objectives/goals of the workbench are, will be determined based on user interviews. 
 
-## Prototyping
 Another possible option for evaluating the workbench, is to capitalize upon the Agile method of working that will be used during this project. After every sprint cycle, a working version of the workbench could be delivered to the relevant stakeholders, which then give feedback on the implemented features of the system, what they would like to see improved and if it fits the workflow of the user. The feedback from each delivered prototype after a sprint will then be used as input for the next sprint, so that you work iteratively towards a verifiable and validated workbench.  
 
-It would be useful if prototyping is indeed possible with the stakeholders for the workbench, a standard questionnaire would be added after each sprint with a set of questions, so that the feedback can be gathered effectively.
+It would be useful if user testing is indeed possible with the stakeholders for the workbench, a standard questionnaire would be added after each sprint with a set of questions, so that the feedback can be gathered effectively.
 
 ## Modelling
 Several models will be made during each sprint that model how the system should work. For example, in the Master/Worker communication phase, several sequence diagrams are made that describe how this feature should work. These diagrams and models could serve as a way for finding the requirements for this part of the system. 
