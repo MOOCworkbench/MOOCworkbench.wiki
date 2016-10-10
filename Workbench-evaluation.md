@@ -1,5 +1,8 @@
 This page describes the plan for evaluation of the workbench.
 
+## Identified stakeholders
+- Users: MOOC researchers
+
 ## User interviews
 During the beginning of the implementation phase, user interviews will be done to establish the current way of working for researchers. This helps to identify the points upon which the workbench can improve the most. 
 
