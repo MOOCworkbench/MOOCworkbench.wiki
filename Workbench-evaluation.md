@@ -1,8 +1,5 @@
 This page describes the plan for evaluation of the workbench.
 
-## Testing
-In order to verify if the workbench is correctly implemented, the main objectives during each sprint will be tested. What the main objectives/goals of the workbench are, will be determined based on user interviews. After each sprint, a working prototype should ideally be delivered and tested by (some) of the stakeholders, in order to verify the implemented features and validate that the correct features were implemented.
-
 ## User interviews
 During the beginning of the implementation phase, user interviews will be done to establish the current way of working for researchers. This helps to identify the points upon which the workbench can improve the most. 
 
@@ -18,6 +15,9 @@ Based on the answers to these questions, the final feature set of the workbench 
 - How are you currently sharing experiments or common functionality? 
 - What are the difficulties in that procedure? 
 - Are you satisfied with that procedure currently?
+
+## Testing
+In order to verify if the workbench is correctly implemented, the main objectives during each sprint will be tested. What the main objectives/goals of the workbench are, will be determined based on user interviews. 
 
 ## Prototyping
 Another possible option for evaluating the workbench, is to capitalize upon the Agile method of working that will be used during this project. After every sprint cycle, a working version of the workbench will be delivered to the relevant stakeholders, which then give feedback on the implemented features of the system and what they would like to see improved and if it fits the workflow of the user. The feedback from each prototype will then be used as input for the next sprint, so that you work iteratively towards a verifiable and validated workbench.  
