@@ -10,6 +10,14 @@ Especially important to identify is first to establish the need for sharing: Do 
 
 Based on the answers to these questions, the final feature set of the workbench will be determined and the high level objectives of the workbench will be set. After the implementation phase is then complete, users will be invited to test and use the system in a real-world environment. This way both the situation before and after can be compared and it can be determined if the workbench fulfills its high level goals.
 
+### Questions
+- Could you describe the steps in which you design/set-up/work on a MOOC experiment?
+- Do you currently feel that you are sometimes replicating work of others? 
+- Do you ever re-use code from you own experiments or from other researchers? If so, what kind of code?
+- How are you currently sharing experiments or common functionality? 
+- What are the difficulties in that procedure? 
+- Are you satisfied with that procedure currently?
+
 ## Prototyping
 Another possible option for evaluating the workbench, is to capitalize upon the Agile method of working that will be used during this project. After every sprint cycle, a working version of the workbench will be delivered to the relevant stakeholders, which then give feedback on the implemented features of the system and what they would like to see improved and if it fits the workflow of the user. The feedback from each prototype will then be used as input for the next sprint, so that you work iteratively towards a verifiable and validated workbench.  
 
