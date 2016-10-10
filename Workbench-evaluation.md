@@ -25,4 +25,7 @@ Another possible option for evaluating the workbench, is to capitalize upon the 
 It would be useful if prototyping is indeed possible with the stakeholders for the workbench, a standard questionnaire would be added after each sprint with a set of questions, so that the feedback can be gathered effectively.
 
 ## Modelling
-Several models will be made during each sprint that model how the system should work. For example, in the Master/Worker communication phase, several sequence diagrams are made that describe how this feature should work and that serve as a way for finding the requirements for this part of the system.
+Several models will be made during each sprint that model how the system should work. For example, in the Master/Worker communication phase, several sequence diagrams are made that describe how this feature should work. These diagrams and models could serve as a way for finding the requirements for this part of the system. 
+
+## Use cases
+Several use cases are proposed in the research proposals. These use cases can be used for requirements elicitation and for verifying and validating if the implemented system is correct, namely by testing if the use case is possible within the system. Use cases are useful for this purpose, as they describe the behavior of the system in such a way that it is easily verified if they are correctly implemented. However, the current use-cases are not verified by the current stakeholders of the system, so that is an issue.
