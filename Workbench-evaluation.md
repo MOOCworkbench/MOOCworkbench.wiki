@@ -1,7 +1,7 @@
 This page describes the plan for evaluation of the workbench.
 
 ## Goals
-The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers.
+The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers. Furthermore, user involvment in the early stages of the development lifecycle, often has positive results, in terms of success of the system as well as user satisfaction [1]. 
 
 ## Identified stakeholders
 - Users: MOOC researchers at TU Delft WIS
@@ -37,3 +37,5 @@ Several models will be made during each sprint that model how the system should 
 
 ## Use cases
 Several use cases are proposed in the research proposals. These use cases can be used for requirements elicitation and for verifying and validating if the implemented system is correct, namely by testing if the use case is possible within the system. Use cases are useful for this purpose, as they describe the behavior of the system in such a way that it is easily verified if they are correctly implemented. However, the current use-cases are not verified by the current stakeholders of the system, so that is an issue. During the course of the project, the use cases could be expanded and used, if deemed necessary because of shortcomings in the other evaluation methods.
+
+[1] S. Kujala, “User Involvement: A Review of the Benefits and Challenges”, Behaviour & Information Technology, 22, 1, 2003, 1-16.
