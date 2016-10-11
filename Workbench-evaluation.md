@@ -23,7 +23,7 @@ Regarding the stage of user involvement, most studies in the literature review o
 A separate aspect of user involvement is during the testing phase, but many studies did not focus specifically upon this type of involvement. The authors of [2] conclude that there is "no compelling evidence in the empirical studies that would illustrate with absolute certainty which phase(s) of SDLC user involvement is most effective".
 
 ### Benefits
-According to the literature review [2] the benefit of user involvement is mostly found in 'user system satisfaction', 'a better understanding of user requirements' and 'improving the quality of resultant application'. 
+According to the literature review [2] the benefit of user involvement is mostly found in 'user system satisfaction', 'a better understanding of user requirements' and 'improving the quality of resultant application'. [3] also shows that user involvement more often leads to system success.
 
 ### Challenges
 The challenges identified by the literature review [2], are lack of motivation, for example users might not be interested to participate or get involved into the project, and problems with attitude and behavior. Also, problems that might arise due to user involvement are a negative attitude, the expectations of the users that might become unrealistic, misunderstandings between users and the developers and conflicts [2].   
@@ -57,3 +57,4 @@ Several use cases are proposed in the research proposals. These use cases can be
 
 [1] S. Kujala, “User Involvement: A Review of the Benefits and Challenges”, Behaviour & Information Technology, 22, 1, 2003, 1-16.
 [2] M. Bano, D. Zowghi / Information and Software Technology 58 (2015) 148–169
+[3] Empir Software Eng (2015) 20:28–81
