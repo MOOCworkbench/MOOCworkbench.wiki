@@ -1,12 +1,12 @@
 This page describes the plan for evaluation of the workbench.
 
 ## Goals
-The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers. Furthermore, user involvment in the early stages of the development lifecycle, often has positive results, in terms of success of the system as well as user satisfaction [1], although more recent empirical research regarding user involvement is not always positive. 
+The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers. Furthermore, user involvement in the early stages of the development lifecycle, often has positive results, in terms of success of the system as well as user satisfaction [1], although more recent empirical research regarding user involvement is not always positive. 
 
 ## Identified stakeholders
 - Users: MOOC researchers at TU Delft WIS
 
-## User interviews
+## User interviews and involvement
 During the beginning of the implementation phase, user interviews will be done to establish the current way of working for researchers. This helps to identify the points upon which the workbench can improve the most. 
 
 Especially important to identify is first to establish the need for sharing: Do researchers currently feel that they are often replicating work? What is the current way of dealing with that: Do they ever re-use code from their own experiments or from other researchers? How are researchers currently sharing experiments or common functionality?  Are they satisfied with that process or does it lead to problems? If so, what kind of problems? What are the difficulties in that procedure? 
@@ -14,6 +14,14 @@ Especially important to identify is first to establish the need for sharing: Do 
 Based on the answers to these questions, the final feature set of the workbench will be determined and the high level objectives of the workbench will be set. After the implementation phase is then complete, users will be invited to test and use the system in a real-world environment. A new user interview is performed after a certain period of time in which the researchers were able to test and use the system. Then questions are asked such as: How satisfied are you overall with the workbench? Does it make sharing of scripts easier? Does it make creating a MOOC experiment easier? Do you feel more productive with the workbench? This way both the situation before and after can be compared and it can be determined if the workbench fulfills its high level goals and is indeed useful. 
 
 Taking away these problems is one thing, but it is important to make sure that the user can work in fact more efficient with the workbench. For this reason, I propose to also ask during the user interview the question to estimate how much time is spent on integrating someone else's code into their own MOOC experiment. Afterwards, with use of the workbench, we can ask that question again. This provides a clear measure to find out if the workbench allows to share experiments more easily.
+
+### Which users and at which stage?
+
+### Benefits
+
+### Challenges
+
+### Degree/level of user involvement
 
 ### Questions
 - Could you describe the steps in which you design/set-up/work on a MOOC experiment?
