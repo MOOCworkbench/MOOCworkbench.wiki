@@ -1,7 +1,7 @@
 This page describes the plan for evaluation of the workbench.
 
 ## Goals
-The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers. Furthermore, user involvment in the early stages of the development lifecycle, often has positive results, in terms of success of the system as well as user satisfaction [1]. 
+The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers. Furthermore, user involvment in the early stages of the development lifecycle, often has positive results, in terms of success of the system as well as user satisfaction [1], although more recent empirical research regarding user involvement is not always positive. 
 
 ## Identified stakeholders
 - Users: MOOC researchers at TU Delft WIS
