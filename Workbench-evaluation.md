@@ -16,6 +16,11 @@ Based on the answers to these questions, the final feature set of the workbench 
 Taking away these problems is one thing, but it is important to make sure that the user can work in fact more efficient with the workbench. For this reason, I propose to also ask during the user interview the question to estimate how much time is spent on integrating someone else's code into their own MOOC experiment. Afterwards, with use of the workbench, we can ask that question again. This provides a clear measure to find out if the workbench allows to share experiments more easily.
 
 ### Which users and at which stage?
+The literature does not describe how to select the users needed for user interviews. According to [2], in which the authors reviewed a large number of user involvement studies over the past couple of decades, anyone can be involved in the software development part and no method for user involvement identification is given.
+
+Regarding the stage of user involvement, most studies in the literature review of [2] found a positive effect to involve users during the design phase (20 percent), followed by the requirements analysis phase (13 percent), followed by the implementation phase (8 percent). Each stage might mean different levels of participation for optimal benefits towards system success. A large number of studies does not mention during which stage user involvement is useful. 
+
+A separate aspect of user involvement is during the testing phase, but many studies did not focus specifically upon this type of involvement. The authors of [2] conclude that there is "no compelling evidence in the empirical studies that would illustrate with absolute certainty which phase(s) of SDLC user involvement is most effective".
 
 ### Benefits
 
@@ -47,3 +52,4 @@ Several models will be made during each sprint that model how the system should 
 Several use cases are proposed in the research proposals. These use cases can be used for requirements elicitation and for verifying and validating if the implemented system is correct, namely by testing if the use case is possible within the system. Use cases are useful for this purpose, as they describe the behavior of the system in such a way that it is easily verified if they are correctly implemented. However, the current use-cases are not verified by the current stakeholders of the system, so that is an issue. During the course of the project, the use cases could be expanded and used, if deemed necessary because of shortcomings in the other evaluation methods.
 
 [1] S. Kujala, “User Involvement: A Review of the Benefits and Challenges”, Behaviour & Information Technology, 22, 1, 2003, 1-16.
+[2] M. Bano, D. Zowghi / Information and Software Technology 58 (2015) 148–169
