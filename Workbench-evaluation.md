@@ -30,6 +30,7 @@ The challenges identified by the literature review [2], are lack of motivation, 
 
 ### Degree/level of user involvement
 
+### Methods
 
 ### Questions
 - Could you describe the steps in which you design/set-up/work on a MOOC experiment?
