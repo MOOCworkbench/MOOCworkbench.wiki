@@ -1,5 +1,8 @@
 This page describes the plan for evaluation of the workbench.
 
+## Goals
+The goals of evaluating the workbench is to understand the needs of the researchers, to build the product according to their needs and to be able to verify that the product fulfills the needs of the researchers.
+
 ## Identified stakeholders
 - Users: MOOC researchers at TU Delft WIS
 
